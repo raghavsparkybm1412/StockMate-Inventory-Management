@@ -33,10 +33,10 @@ StockMate/
 
 | Member | Module / File | Responsibilities |
 | :--- | :--- | :--- |
-| **Member 1** (`[Name]`) | `StockMate.java` | `main()`, `JFrame` setup, sidebar navigation, `CardLayout`, `createDashboardView()`, `CurrencyRenderer` |
-| **Member 2** (`[Name]`) | `ProductManager.java` | `addProductDialog()`, `editProductDialog()`, `deleteProductAction()`, form validation |
-| **Member 3** (`[Name]`) | `StockManager.java` | `createStockManagementView()`, `stockInAction()`, `stockOutAction()`, negative-stock prevention |
-| **Member 4** (`[Name]`) | `ReportAndStorage.java` | `createReportsView()`, `updateDashboard()`, MySQL JDBC connection, `loadCSVData()`, `saveCSVData()` |
+| **Member 1** (Charvi) | `StockMate.java` | `main()`, `JFrame` setup, sidebar navigation, `CardLayout`, `createDashboardView()`, `CurrencyRenderer` |
+| **Member 2** (Gaurav Thakur) | `ProductManager.java` | `addProductDialog()`, `editProductDialog()`, `deleteProductAction()`, form validation |
+| **Member 3** (Prachi) | `StockManager.java` | `createStockManagementView()`, `stockInAction()`, `stockOutAction()`, negative-stock prevention |
+| **Member 4** (Raghav Kaushal) | `ReportAndStorage.java` | `createReportsView()`, `updateDashboard()`, MySQL JDBC connection, `loadCSVData()`, `saveCSVData()` |
 
 ---
 
